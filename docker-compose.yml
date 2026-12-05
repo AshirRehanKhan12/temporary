@@ -1,0 +1,10 @@
+services:
+  cicd-predictor:
+    image: ashirrehan1/cicd-build-predictor:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cicd-build-predictor
+    volumes:
+      - ./test/input:/input/data
+      - ./test/output:/output
